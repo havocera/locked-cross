@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "study": "GDSCv1",
+      "variant": "raw",
+      "independent_rmse": 0.149431850369925,
+      "unchanged_pairs": 157574,
+      "independent_macro_spearman": 0.1641070262685537,
+      "eligible_drugs": 290
+    },
+    {
+      "study": "GDSCv1",
+      "variant": "guarded",
+      "independent_rmse": 0.14776963010174865,
+      "unchanged_pairs": 157574,
+      "independent_macro_spearman": 0.164974804557508,
+      "eligible_drugs": 290
+    },
+    {
+      "study": "NCI60",
+      "variant": "raw",
+      "independent_rmse": 33368030426.4162,
+      "unchanged_pairs": 2167361,
+      "independent_macro_spearman": 0.004992949972476073,
+      "eligible_drugs": 54896
+    },
+    {
+      "study": "NCI60",
+      "variant": "guarded",
+      "independent_rmse": 0.11994318988050173,
+      "unchanged_pairs": 2167361,
+      "independent_macro_spearman": 0.006355290906377142,
+      "eligible_drugs": 54896
+    }
+  ],
+  "original_input_hashes_unchanged": true,
+  "bounds_recomputed_from_source_only": true,
+  "seen_drug_predictions_identical": true,
+  "original_error_share_recomputed": true
+}

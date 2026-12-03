@@ -1,0 +1,11 @@
+family,test_study,regime,comparison,n_paired_drugs,effect,ci_low,ci_high,p_raw,p_adjusted,adjustment,family_size
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,additive_matched_minus_selected_inductive_mf,111,-0.12372860846136545,-0.1567452509290394,-0.09666258241629025,0.0002,0.0016,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,cell_knn_minus_selected_inductive_mf,111,-0.017890399972651794,-0.03099352086644444,-0.005659225825836277,0.0072,0.0216,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,drug_knn_minus_selected_inductive_mf,111,-0.01849372579903408,-0.03367317690418651,-0.007600490866716903,0.0044,0.0176,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,histgb_minus_selected_inductive_mf,111,-0.09406462287221466,-0.12238898773894732,-0.07026851052534594,0.0002,0.0016,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,itens_k16_minus_selected_inductive_mf,111,-0.006916507968793587,-0.018296088486234936,0.003006728343256277,0.2104,0.2104,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,lightgbm_minus_selected_inductive_mf,111,-0.083266053492469,-0.108135979689267,-0.061744991533078365,0.0002,0.0016,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,product_knn_minus_selected_inductive_mf,111,-0.016454619742228557,-0.02925713121135533,-0.004972643950198814,0.0078,0.0216,Holm,8
+candidate_vs_seed_averaged_locked_mf_on_GDSCv1_overlap,GDSCv1,cross_study_overlap,ridge_bilinear_minus_selected_inductive_mf,111,-0.11023634650048746,-0.14268633234266048,-0.08311122833804072,0.0002,0.0016,Holm,8
+ITENS_vs_seed_averaged_locked_MF_across_confirmation_screens,GDSCv1,cross_study_overlap,itens_k16_minus_selected_inductive_mf,111,-0.006916507968793587,-0.018296088486234936,0.003006728343256277,0.2104,0.2104,Holm,2
+ITENS_vs_seed_averaged_locked_MF_across_confirmation_screens,NCI60,cross_study_overlap,itens_k16_minus_selected_inductive_mf,196,0.024301485260821265,0.00240415561464749,0.04493307962217329,0.0268,0.0536,Holm,2

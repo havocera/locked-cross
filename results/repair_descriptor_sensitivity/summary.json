@@ -1,0 +1,87 @@
+{
+  "source": {
+    "pairs": 300507,
+    "cells": 822,
+    "drugs": 459
+  },
+  "seeds": [
+    104729,
+    130363,
+    155921,
+    181081,
+    205759,
+    231481,
+    257053,
+    282433,
+    308113,
+    333667
+  ],
+  "original_NCI60": {
+    "n_pairs": 2167361,
+    "n_drugs": 54897,
+    "rmse": 33368029824.8316,
+    "total_squared_error": 2.4131948195595697e+27,
+    "top1_drug": "SMI_48082",
+    "top1_share": 1.0,
+    "top1_pairs": 45,
+    "top10_share": 1.0,
+    "top10_pairs": 421,
+    "other_drugs_squared_error": 120042748.17774293,
+    "other_drugs_error_share": 4.9744325325400726e-20,
+    "top1_share_note": "Float64 rounds top1/top10 share to 1.0; explicit remaining error share is reported separately."
+  },
+  "chemistry": {
+    "rdkit_version": "2026.03.6",
+    "mordred_installed": false,
+    "audited_drug_count": 1314
+  },
+  "descriptor_recomputed_with_original_mordred": false,
+  "interpretation": "SMI_48082 is a valid connected 102-heavy-atom structure, and its enormous VR1_A/VR2_A are already in the raw descriptor file (not introduced by merge/PCA). VR2_A is numerically consistent with VR1_A/102. Eigenvector-based adjacency indices can be highly sensitive to tiny eigenvector entries; without original Mordred version/settings and recomputation the VR values cannot be classified as calculation artifacts or valid descriptor extremes. WPath extremes match RDKit disconnected-distance sentinel sums, identifying a representation convention rather than biological domain-shift evidence. Guarding removes catastrophic amplitude but target-only NCI60 macro ranking remains near zero.",
+  "definition_sources": [
+    "https://mordred-descriptor.github.io/documentation/master/matrix.html",
+    "https://mordred-descriptor.github.io/documentation/v0.3.0/_modules/mordred/WienerIndex.html"
+  ],
+  "diagnostic_scope": "RDKit shortest-path distance sums serve as independent structural diagnostics rather than original Mordred descriptor regeneration.",
+  "SMI_48082": {
+    "canonical_isomeric_smiles": "O=C(NCCCCCCNC(=O)n1cc(F)c(=O)[nH]c1=O)NCCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCCNC(=O)C(O)C(O)C(O)C(O)CO",
+    "valid_sanitized": true,
+    "n_atoms": 102,
+    "n_fragments": 1,
+    "raw_values": {
+      "VR1_A": "3.599286253077786e+21",
+      "VR2_A": "3.528712012821359e+19",
+      "WPath": "170003"
+    }
+  },
+  "WPath_audit": {
+    "extreme_threshold": 10000000000.0,
+    "extreme_drugs": 1292,
+    "disconnected": 1292,
+    "valid_sanitized": 1292,
+    "matches_RDKit_distance_sum_float32": 1292,
+    "distance_sentinel": 100000000.0,
+    "meaning": "Unweighted all-atom-pair shortest-path distance sum (hydrogens implicit). RDKit uses 1e8 for interfragment distances; sentinel pairs explain huge WPath. Not physical connected-parent path lengths."
+  },
+  "raw_rerun_vs_original": {
+    "max_absolute_prediction_difference": 681645.4321289062,
+    "rmse_relative_difference": 1.8028771808786814e-08,
+    "note": "Two-thread rerun versus original numerical execution; values differ at small relative floating-point scale, not byte-identical predictions."
+  },
+  "raw_trace_audit": {
+    "rows": 3945,
+    "finite_numeric_rows": 1359,
+    "finite_numeric_float32_matches": 1359,
+    "nonnumeric_or_missing_rows": 2586,
+    "note": "Text and missing/error outputs retained verbatim; finite raw values compared after original float32 cast."
+  },
+  "guard_support": {
+    "GDSCv1": {
+      "changed_drugs": 80,
+      "pairs_with_changed_drug_descriptors": 44604
+    },
+    "NCI60": {
+      "changed_drugs": 36154,
+      "pairs_with_changed_drug_descriptors": 1422842
+    }
+  }
+}

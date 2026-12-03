@@ -1,0 +1,22 @@
+{
+  "confirmatory_protocol_sha256": "b9e52f74716541806fbf7f38c6e4fffb96f01145416a5b4b0b4508333dc12731",
+  "grid_sha256": "7db241298d1a7f13613ce9bf8b4a69c9c7e18406f866d34d190708ce9829a7ed",
+  "holdout_labels_seen": false,
+  "model_family": "inductive_matrix_factorization",
+  "selected_configuration": {
+    "config_id": "rank64_l21",
+    "fold_sd": 0.0788247572358718,
+    "iterations": 30,
+    "mean_mae": 0.1007584138948187,
+    "n_folds": 15,
+    "projection_alpha": 10.0,
+    "rank": 64,
+    "regularization": 1.0,
+    "selection_rule": "macro_spearman_desc_mae_asc_rank_asc_config_lexical",
+    "selection_score": 0.333569423847589,
+    "valid_regimes": 3
+  },
+  "selection_population": "CTRPv2 only",
+  "status": "locked_before_holdout_acquisition",
+  "ten_seed_summary_sha256": "1098b7370b83d9c4355267eae13557769efe14089654b22b6f1a5888ffa7de8c"
+}

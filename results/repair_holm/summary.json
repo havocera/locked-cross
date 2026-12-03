@@ -1,0 +1,14 @@
+[
+  {
+    "study": "GDSCv1",
+    "p_raw": 0.0062,
+    "previous": 0.0124,
+    "corrected": 0.0124
+  },
+  {
+    "study": "NCI60",
+    "p_raw": 0.7644,
+    "previous": 1.0,
+    "corrected": 0.7644
+  }
+]

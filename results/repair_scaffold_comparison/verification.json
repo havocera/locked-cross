@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "score_rows": 9180,
+  "folds": 100,
+  "seeds": [
+    104729,
+    130363,
+    155921,
+    181081,
+    205759,
+    231481,
+    257053,
+    282433,
+    308113,
+    333667
+  ],
+  "every_drug_once_each_seed": true,
+  "source_config_equality": true,
+  "fold_local_reducers": true,
+  "no_drug_or_response_leakage": true,
+  "scaffold_no_cluster_leakage": true,
+  "all_source_pair_keys_once_each_seed": true,
+  "biological_ci_recomputed": true
+}
